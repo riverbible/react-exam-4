@@ -4,7 +4,8 @@ import Home from "./pages/Home"
 import Company from "./pages/Company"
 import NotFound from "./pages/NotFound"
 import AboutDetail from "./pages/AboutDetail"
-import Contect from "./pages/Contect"
+import Contact from "./pages/Contact"
+import CompanyDetail from "./pages/CompanyDetail"
 
 function App() {
   return (
@@ -21,7 +22,8 @@ function App() {
         <Route path="/about" element={<About />} />
         <Route path="/about/:id" element={<AboutDetail />} />
         <Route path="/company" element={<Company />} />
-        <Route path="/contect" element={<Contect />} />
+        <Route path="/company/:id" element={<CompanyDetail />} />
+        <Route path="/contect" element={<Contact />} />
         <Route path="*" element={<NotFound />} />
       </Routes>
     </div>

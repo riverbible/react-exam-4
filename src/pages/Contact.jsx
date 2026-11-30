@@ -1,6 +1,6 @@
 import React from 'react'
 
-const Contect = () => {
+const Contact = () => {
   return (
     <div>
       연락처
@@ -8,4 +8,4 @@ const Contect = () => {
   )
 }
 
-export default Contect
+export default Contact
